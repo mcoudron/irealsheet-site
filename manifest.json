@@ -47,7 +47,14 @@
           "name": "files",
           "accept": [
             ".chartjam",
-            "application/vnd.chartjam"
+            "application/vnd.chartjam",
+            ".musicxml",
+            ".mxl",
+            ".xml",
+            "application/vnd.recordare.musicxml+xml",
+            "application/vnd.recordare.musicxml",
+            "application/xml",
+            "text/xml"
           ]
         }
       ]
@@ -59,6 +66,12 @@
       "accept": {
         "application/vnd.chartjam": [
           ".chartjam"
+        ],
+        "application/vnd.recordare.musicxml+xml": [
+          ".musicxml"
+        ],
+        "application/vnd.recordare.musicxml": [
+          ".mxl"
         ]
       }
     }
