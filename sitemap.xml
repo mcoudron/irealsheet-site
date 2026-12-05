@@ -21,6 +21,11 @@
 <priority>0.5</priority>
 </url>
 <url>
+<loc>https://chartjam.app/press/</loc>
+<changefreq>monthly</changefreq>
+<priority>0.3</priority>
+</url>
+<url>
 <loc>https://chartjam.app/legal/</loc>
 <changefreq>monthly</changefreq>
 <priority>0.2</priority>
