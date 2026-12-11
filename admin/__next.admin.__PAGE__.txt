@@ -1,74 +1,35 @@
-1:"$Sreact.fragment"
-2:"/_next/static/chunks/3w0w62jmf3bky.js"
+2:"$Sreact.fragment"
 3:"/_next/static/chunks/2kd-rp9u_ohyh.js"
-4:"/_next/static/chunks/1zeg-jzmwx8v-.js"
+4:"/_next/static/chunks/3_jwrrr1587xd.js"
 5:"/_next/static/chunks/1asdh6za2hbz0.js"
-6:"/_next/static/chunks/219eis4k4iclt.js"
-7:"/_next/static/chunks/0h4fu17vvaimw.js"
-8:"/_next/static/chunks/1fd83oexggwm7.js"
-9:"/_next/static/chunks/175fy_skepn9b.js"
-a:I[39756,["$2","$3","$4","$5","$6","$7","$8","$9"],"default"]
-b:I[37457,["$2","$3","$4","$5","$6","$7","$8","$9"],"default"]
-c:I[27437,["$2","$3","$4","$5","$6","$7","$8","$9"],"default"]
-d:I[47178,["$2","$3","$4","$5","$6","$7","$8","$9"],"default"]
-e:I[93610,["$2","$3","$4","$5","$6","$7","$8","$9"],"default"]
-f:I[13761,["$2","$3","$4","$5","$6","$7","$8","$9"],"default"]
-10:I[40603,["$2","$3","$4","$5","$6","$7","$8","$9"],"default"]
-11:I[28977,["$2","$3","$4","$5","$6","$7","$8","$9"],"default"]
-12:I[1566,["$2","$3","$4","$5","$6","$7","$8","$9"],"default"]
-13:I[32747,["$2","$3","$4","$5","$6","$7","$8","$9"],"default"]
-14:I[33613,["$2","$3","$4","$5","$6","$7","$8","$9"],"default"]
-1b:"/_next/static/chunks/2lbbpml2ba8bj.js"
-1c:I[18143,["$2","$3","$4","$5","$6","$7","$8","$9","$1b"],""]
-1d:I[67933,["$2","$3","$4","$5","$6","$7","$8","$9","$1b"],"default"]
-1e:I[68450,["$2","$3","$4","$5","$6","$7","$8","$9","$1b"],"default"]
-21:"ViewportBoundary"
-22:I[97367,["$2","$3","$4","$5","$6","$7","$8","$9"],"$21"]
-23:"MetadataBoundary"
-24:I[97367,["$2","$3","$4","$5","$6","$7","$8","$9"],"$23"]
-25:"$Sreact.suspense"
-:HL["/_next/static/chunks/2cy3s7viz5fqh.css","style"]
-16:X
-19:X
-19:C
-1a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","main",null,{"className":"mx-auto flex min-h-screen max-w-md flex-col gap-6 px-6 py-12","children":[["$","$L1c",null,{"href":"/","aria-label":"Back to the library","className":"flex items-center gap-2 text-sm text-slate-400 hover:text-slate-200","children":[["$","svg",null,{"viewBox":"0 0 24 24","fill":"none","aria-hidden":true,"focusable":false,"stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","className":"h-5 w-5","children":["$","path",null,{"d":"M20 12H5M11 6l-6 6 6 6"}]}]," ",["$","$L1d",null,{"k":"common.library"}]]}],["$","h1",null,{"className":"text-2xl font-bold","children":["$","$L1d",null,{"k":"admin.title"}]}],["$","$L1e",null,{}]]}],[["$","script","script-0",{"src":"/_next/static/chunks/2lbbpml2ba8bj.js","async":true}]],"$L1f"]}],"p":"$@20","v":null,"s":"$16"}}]]
-17:[["children",{"s":"admin","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@18","v":"$19","s":"$16"},"c":"$Q1a"}]]
-0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2cy3s7viz5fqh.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/3w0w62jmf3bky.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/2kd-rp9u_ohyh.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/1zeg-jzmwx8v-.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/1asdh6za2hbz0.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/219eis4k4iclt.js","async":true}],["$","script","script-5",{"src":"/_next/static/chunks/0h4fu17vvaimw.js","async":true}],["$","script","script-6",{"src":"/_next/static/chunks/1fd83oexggwm7.js","async":true}],["$","script","script-7",{"src":"/_next/static/chunks/175fy_skepn9b.js","async":true}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","script",null,{"dangerouslySetInnerHTML":{"__html":"try{var t=localStorage.getItem(\"irealsheet.theme\");if(t===\"light\"||t===\"dark\")document.documentElement.dataset.theme=t}catch(e){}"}}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"try{var c=localStorage.getItem(\"chartjam.locale\"),L=[\"en\",\"nl\",\"fr\",\"de\",\"es\",\"pt-BR\",\"it\"],l=\"en\";if(L.indexOf(c)>=0)l=c;else{var p=navigator.languages||[navigator.language],f=0;for(var i=0;i<p.length&&!f;i++){var t=(p[i]||\"\").toLowerCase(),b=t.split(\"-\")[0];for(var j=0;j<L.length;j++){var m=L[j].toLowerCase();if(m===t||m.split(\"-\")[0]===b){l=L[j];f=1;break}}}}var d=document.documentElement;d.lang=l;if(l!==\"en\"){d.setAttribute(\"data-i18n-pending\",\"\");setTimeout(function(){d.removeAttribute(\"data-i18n-pending\")},1500)}}catch(e){}"}}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"try{if(localStorage.getItem(\"chartjam.aboutHidden\")===\"1\")document.documentElement.setAttribute(\"data-about-hidden\",\"\")}catch(e){}"}}]]}],["$","body",null,{"className":"_2HyNMa_variable antialiased bg-slate-950 text-slate-100","children":[["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}],["$","$Lc",null,{}],["$","$Ld",null,{}],["$","$Le",null,{}],["$","$Lf",null,{}],["$","$L10",null,{}],["$","$L11",null,{}],["$","$L12",null,{}],["$","$L13",null,{}],["$","$L14",null,{"basePath":""}]]}]]}]]}],"p":"$@15","v":null,"s":"$16"},"c":"$Q17"},"h":{"r":["$","$1","h",{"children":[null,["$","$L22",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#f8fafc","media":"(prefers-color-scheme: light)"}],["$","meta","3",{"name":"theme-color","content":"#0f172a","media":"(prefers-color-scheme: dark)"}]]}],["$","$L24",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$25",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Admin · ChartJam"}],["$","meta","1",{"name":"description","content":"Jazz backing tracks to play along with in your browser: piano, bass, guitar and drums for jazz standards and songs, lead sheets in any key and for your instrument (B♭, E♭, F, bass clef), styles from swing to bossa nova, ear training, a tuner, setlists and stage mode. Free."}],"$L26","$L27","$L28","$L29","$L2a","$L2b","$L2c","$L2d","$L2e","$L2f","$L30","$L31","$L32","$L33","$L34","$L35","$L36","$L37","$L38","$L39","$L3a","$L3b","$L3c","$L3d","$L3e","$L3f"]}]}],null]}],"$L40"]}],"p":"$@41","v":null,"s":"$16"}},"u":"$@42","b":"7iLvcxyNA3VmRVUl1WHtd"}
-43:I[97367,["$2","$3","$4","$5","$6","$7","$8","$9"],"OutletBoundary"]
-45:I[27201,["$2","$3","$4","$5","$6","$7","$8","$9"],"IconMark"]
-1f:["$","$L43",null,{"children":["$","$25",null,{"name":"Next.MetadataOutlet","children":"$@44"}]}]
-26:["$","link","2",{"rel":"manifest","href":"/manifest.json"}]
-27:["$","meta","3",{"name":"keywords","content":"backing tracks,jazz backing tracks,play along,play-along app,lead sheets,transpose,jazz standards,practice app,ear training,setlist app,real book,B flat,E flat,tuner"}]
-28:["$","meta","4",{"name":"robots","content":"noindex, nofollow"}]
-29:["$","link","5",{"rel":"canonical","href":"https://chartjam.app/"}]
-2a:["$","meta","6",{"name":"mobile-web-app-capable","content":"yes"}]
-2b:["$","meta","7",{"name":"apple-mobile-web-app-title","content":"ChartJam"}]
-2c:["$","meta","8",{"name":"apple-mobile-web-app-status-bar-style","content":"black-translucent"}]
-2d:["$","meta","9",{"property":"og:title","content":"ChartJam: jazz backing tracks and lead sheets in any key"}]
-2e:["$","meta","10",{"property":"og:description","content":"Jazz backing tracks to play along with in your browser: piano, bass, guitar and drums for jazz standards and songs, lead sheets in any key and for your instrument (B♭, E♭, F, bass clef), styles from swing to bossa nova, ear training, a tuner, setlists and stage mode. Free."}]
-2f:["$","meta","11",{"property":"og:url","content":"https://chartjam.app/"}]
-30:["$","meta","12",{"property":"og:site_name","content":"ChartJam"}]
-31:["$","meta","13",{"property":"og:image","content":"https://chartjam.app/icons/icon-512.png"}]
-32:["$","meta","14",{"property":"og:image:width","content":"512"}]
-33:["$","meta","15",{"property":"og:image:height","content":"512"}]
-34:["$","meta","16",{"property":"og:image:alt","content":"ChartJam"}]
-35:["$","meta","17",{"property":"og:type","content":"website"}]
-36:["$","meta","18",{"name":"twitter:card","content":"summary"}]
-37:["$","meta","19",{"name":"twitter:title","content":"ChartJam: jazz backing tracks and lead sheets in any key"}]
-38:["$","meta","20",{"name":"twitter:description","content":"Jazz backing tracks to play along with in your browser: piano, bass, guitar and drums for jazz standards and songs, lead sheets in any key and for your instrument (B♭, E♭, F, bass clef), styles from swing to bossa nova, ear training, a tuner, setlists and stage mode. Free."}]
-39:["$","meta","21",{"name":"twitter:image","content":"https://chartjam.app/icons/icon-512.png"}]
-3a:["$","link","22",{"rel":"icon","href":"/favicon.ico?favicon.1v6f1haca8v71.ico","sizes":"48x48","type":"image/x-icon"}]
-3b:["$","link","23",{"rel":"icon","href":"/icons/favicon.svg","type":"image/svg+xml"}]
-3c:["$","link","24",{"rel":"icon","href":"/icons/icon-192.png","sizes":"192x192","type":"image/png"}]
-3d:["$","link","25",{"rel":"icon","href":"/icons/icon-512.png","sizes":"512x512","type":"image/png"}]
-3e:["$","link","26",{"rel":"apple-touch-icon","href":"/icons/apple-touch-icon-180.png","sizes":"180x180","type":"image/png"}]
-3f:["$","$L45","27",{}]
-40:["$","meta",null,{"name":"next-size-adjust","content":""}]
-16:300
-44:null
-42:true
-16:C
+6:"/_next/static/chunks/1-ej5txn-wa7d.js"
+7:"/_next/static/chunks/219eis4k4iclt.js"
+8:"/_next/static/chunks/1zeg-jzmwx8v-.js"
+9:"/_next/static/chunks/03g9q0p6vog8w.js"
+a:"/_next/static/chunks/2bzlc76nnvj81.js"
+b:I[39756,["$3","$4","$5","$6","$7","$8","$9","$a"],"default"]
+c:I[37457,["$3","$4","$5","$6","$7","$8","$9","$a"],"default"]
+11:"/_next/static/chunks/2lbbpml2ba8bj.js"
+12:I[18143,["$3","$4","$5","$6","$7","$8","$9","$a","$11"],""]
+13:I[67933,["$3","$4","$5","$6","$7","$8","$9","$a","$11"],"default"]
+14:I[68450,["$3","$4","$5","$6","$7","$8","$9","$a","$11"],"default"]
+15:I[97367,["$3","$4","$5","$6","$7","$8","$9","$a"],"OutletBoundary"]
+16:"$Sreact.suspense"
+19:"ViewportBoundary"
+1a:I[97367,["$3","$4","$5","$6","$7","$8","$9","$a"],"$19"]
+1b:"MetadataBoundary"
+1c:I[97367,["$3","$4","$5","$6","$7","$8","$9","$a"],"$1b"]
+1d:I[27201,["$3","$4","$5","$6","$7","$8","$9","$a"],"IconMark"]
+e:X
+e:C
+f:X
+10:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","main",null,{"className":"mx-auto flex min-h-screen max-w-md flex-col gap-6 px-6 py-12","children":[["$","$L12",null,{"href":"/","className":"flex items-center gap-2 text-sm text-slate-400 hover:text-slate-200","children":[["$","svg",null,{"viewBox":"0 0 24 24","fill":"none","aria-hidden":true,"focusable":false,"stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","className":"h-5 w-5","children":["$","path",null,{"d":"M20 12H5M11 6l-6 6 6 6"}]}]," ",["$","$L13",null,{"k":"common.library"}]]}],["$","h1",null,{"className":"text-2xl font-bold","children":["$","$L13",null,{"k":"admin.title"}]}],["$","$L14",null,{}]]}],[["$","script","script-0",{"src":"/_next/static/chunks/2lbbpml2ba8bj.js","async":true}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":"$@18","v":null,"s":"$f"}}]]
+1:[["children",{"s":"admin","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$Lb",null,{"parallelRouterKey":"children","template":["$","$Lc",null,{}]}]]}],"p":"$@d","v":"$e","s":"$f"},"c":"$Q10"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1a",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#f8fafc","media":"(prefers-color-scheme: light)"}],["$","meta","3",{"name":"theme-color","content":"#0f172a","media":"(prefers-color-scheme: dark)"}]]}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Admin · ChartJam"}],["$","meta","1",{"name":"description","content":"Jazz backing tracks to play along with in your browser: piano, bass, guitar and drums for jazz standards and songs, lead sheets in any key and for your instrument (B♭, E♭, F, bass clef), styles from swing to bossa nova, ear training, a tuner, setlists and stage mode. Free."}],["$","link","2",{"rel":"manifest","href":"/manifest.json"}],["$","meta","3",{"name":"keywords","content":"backing tracks,jazz backing tracks,play along,play-along app,lead sheets,transpose,jazz standards,practice app,ear training,setlist app,real book,B flat,E flat,tuner"}],["$","meta","4",{"name":"robots","content":"noindex, nofollow"}],["$","link","5",{"rel":"canonical","href":"https://chartjam.app/"}],["$","meta","6",{"name":"mobile-web-app-capable","content":"yes"}],["$","meta","7",{"name":"apple-mobile-web-app-title","content":"ChartJam"}],["$","meta","8",{"name":"apple-mobile-web-app-status-bar-style","content":"black-translucent"}],["$","meta","9",{"property":"og:title","content":"ChartJam: jazz backing tracks and lead sheets in any key"}],["$","meta","10",{"property":"og:description","content":"Jazz backing tracks to play along with in your browser: piano, bass, guitar and drums for jazz standards and songs, lead sheets in any key and for your instrument (B♭, E♭, F, bass clef), styles from swing to bossa nova, ear training, a tuner, setlists and stage mode. Free."}],["$","meta","11",{"property":"og:url","content":"https://chartjam.app/"}],["$","meta","12",{"property":"og:site_name","content":"ChartJam"}],["$","meta","13",{"property":"og:image","content":"https://chartjam.app/icons/icon-512.png"}],["$","meta","14",{"property":"og:image:width","content":"512"}],["$","meta","15",{"property":"og:image:height","content":"512"}],["$","meta","16",{"property":"og:image:alt","content":"ChartJam"}],["$","meta","17",{"property":"og:type","content":"website"}],["$","meta","18",{"name":"twitter:card","content":"summary"}],["$","meta","19",{"name":"twitter:title","content":"ChartJam: jazz backing tracks and lead sheets in any key"}],["$","meta","20",{"name":"twitter:description","content":"Jazz backing tracks to play along with in your browser: piano, bass, guitar and drums for jazz standards and songs, lead sheets in any key and for your instrument (B♭, E♭, F, bass clef), styles from swing to bossa nova, ear training, a tuner, setlists and stage mode. Free."}],["$","meta","21",{"name":"twitter:image","content":"https://chartjam.app/icons/icon-512.png"}],["$","link","22",{"rel":"icon","href":"/favicon.ico?favicon.1v6f1haca8v71.ico","sizes":"48x48","type":"image/x-icon"}],["$","link","23",{"rel":"icon","href":"/icons/favicon.svg","type":"image/svg+xml"}],["$","link","24",{"rel":"icon","href":"/icons/icon-192.png","sizes":"192x192","type":"image/png"}],["$","link","25",{"rel":"icon","href":"/icons/icon-512.png","sizes":"512x512","type":"image/png"}],["$","link","26",{"rel":"apple-touch-icon","href":"/icons/apple-touch-icon-180.png","sizes":"180x180","type":"image/png"}],["$","$L1d","27",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1e","v":null,"s":"$f"}},"u":"$@1f","b":"f3WicWehQPbLfMVBoX1Bk"}
+17:null
+1f:true
+f:300
+f:C
+d:"$undefined"
+1e:"$undefined"
 18:"$undefined"
-15:"$undefined"
-41:"$undefined"
-20:"$undefined"

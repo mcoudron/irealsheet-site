@@ -1,83 +1,37 @@
-1:"$Sreact.fragment"
-2:"/_next/static/chunks/3w0w62jmf3bky.js"
+2:"$Sreact.fragment"
 3:"/_next/static/chunks/2kd-rp9u_ohyh.js"
-4:"/_next/static/chunks/1zeg-jzmwx8v-.js"
+4:"/_next/static/chunks/3_jwrrr1587xd.js"
 5:"/_next/static/chunks/1asdh6za2hbz0.js"
-6:"/_next/static/chunks/219eis4k4iclt.js"
-7:"/_next/static/chunks/0h4fu17vvaimw.js"
-8:"/_next/static/chunks/1fd83oexggwm7.js"
-9:"/_next/static/chunks/175fy_skepn9b.js"
-a:I[39756,["$2","$3","$4","$5","$6","$7","$8","$9"],"default"]
-b:I[37457,["$2","$3","$4","$5","$6","$7","$8","$9"],"default"]
-c:I[27437,["$2","$3","$4","$5","$6","$7","$8","$9"],"default"]
-d:I[47178,["$2","$3","$4","$5","$6","$7","$8","$9"],"default"]
-e:I[93610,["$2","$3","$4","$5","$6","$7","$8","$9"],"default"]
-f:I[13761,["$2","$3","$4","$5","$6","$7","$8","$9"],"default"]
-10:I[40603,["$2","$3","$4","$5","$6","$7","$8","$9"],"default"]
-11:I[28977,["$2","$3","$4","$5","$6","$7","$8","$9"],"default"]
-12:I[1566,["$2","$3","$4","$5","$6","$7","$8","$9"],"default"]
-13:I[32747,["$2","$3","$4","$5","$6","$7","$8","$9"],"default"]
-14:I[33613,["$2","$3","$4","$5","$6","$7","$8","$9"],"default"]
-28:"ViewportBoundary"
-29:I[97367,["$2","$3","$4","$5","$6","$7","$8","$9"],"$28"]
-2a:"MetadataBoundary"
-2b:I[97367,["$2","$3","$4","$5","$6","$7","$8","$9"],"$2a"]
-2c:"$Sreact.suspense"
-:HL["/_next/static/chunks/2cy3s7viz5fqh.css","style"]
-16:X
-19:X
-19:C
-1c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","main",null,{"className":"mx-auto flex min-h-screen max-w-2xl flex-col gap-6 px-6 py-12","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"MusicComposition\",\"name\":\"A Good Man Is Hard to Find\",\"composer\":{\"@type\":\"Person\",\"name\":\"Eddie Green\"},\"musicalKey\":\"C\",\"url\":\"https://chartjam.app/songs/a-good-man-is-hard-to-find/\"}"}}],["$","div",null,{"className":"flex items-center gap-2","children":["$L1d","$L1e"]}],"$L1f","$L20","$L21","$L22","$L23","$L24"]}],["$L25"],"$L26"]}],"p":"$@27","v":null,"s":"$16"}}]]
-1a:[["children",{"s":{"n":"slug","t":"d","k":"a-good-man-is-hard-to-find","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@1b","v":"$19","s":"$16"},"c":"$Q1c"}]]
-17:[["children",{"s":"songs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@18","v":"$19","s":"$16"},"c":"$Q1a"}]]
-0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2cy3s7viz5fqh.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/3w0w62jmf3bky.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/2kd-rp9u_ohyh.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/1zeg-jzmwx8v-.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/1asdh6za2hbz0.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/219eis4k4iclt.js","async":true}],["$","script","script-5",{"src":"/_next/static/chunks/0h4fu17vvaimw.js","async":true}],["$","script","script-6",{"src":"/_next/static/chunks/1fd83oexggwm7.js","async":true}],["$","script","script-7",{"src":"/_next/static/chunks/175fy_skepn9b.js","async":true}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","script",null,{"dangerouslySetInnerHTML":{"__html":"try{var t=localStorage.getItem(\"irealsheet.theme\");if(t===\"light\"||t===\"dark\")document.documentElement.dataset.theme=t}catch(e){}"}}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"try{var c=localStorage.getItem(\"chartjam.locale\"),L=[\"en\",\"nl\",\"fr\",\"de\",\"es\",\"pt-BR\",\"it\"],l=\"en\";if(L.indexOf(c)>=0)l=c;else{var p=navigator.languages||[navigator.language],f=0;for(var i=0;i<p.length&&!f;i++){var t=(p[i]||\"\").toLowerCase(),b=t.split(\"-\")[0];for(var j=0;j<L.length;j++){var m=L[j].toLowerCase();if(m===t||m.split(\"-\")[0]===b){l=L[j];f=1;break}}}}var d=document.documentElement;d.lang=l;if(l!==\"en\"){d.setAttribute(\"data-i18n-pending\",\"\");setTimeout(function(){d.removeAttribute(\"data-i18n-pending\")},1500)}}catch(e){}"}}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"try{if(localStorage.getItem(\"chartjam.aboutHidden\")===\"1\")document.documentElement.setAttribute(\"data-about-hidden\",\"\")}catch(e){}"}}]]}],["$","body",null,{"className":"_2HyNMa_variable antialiased bg-slate-950 text-slate-100","children":[["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}],["$","$Lc",null,{}],["$","$Ld",null,{}],["$","$Le",null,{}],["$","$Lf",null,{}],["$","$L10",null,{}],["$","$L11",null,{}],["$","$L12",null,{}],["$","$L13",null,{}],["$","$L14",null,{"basePath":""}]]}]]}]]}],"p":"$@15","v":null,"s":"$16"},"c":"$Q17"},"h":{"r":["$","$1","h",{"children":[null,["$","$L29",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#f8fafc","media":"(prefers-color-scheme: light)"}],["$","meta","3",{"name":"theme-color","content":"#0f172a","media":"(prefers-color-scheme: dark)"}]]}],["$","$L2b",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$2c",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"A Good Man Is Hard to Find: backing track and lead sheet in any key · ChartJam"}],["$","meta","1",{"name":"description","content":"A backing track for A Good Man Is Hard to Find by Eddie Green to play along with in your browser: the lead sheet in C or any key, for your instrument (B♭, E♭, F, bass clef), 4/4, 132 bpm. Free."}],"$L2d","$L2e","$L2f","$L30","$L31","$L32","$L33","$L34","$L35","$L36","$L37","$L38","$L39","$L3a","$L3b","$L3c","$L3d","$L3e","$L3f","$L40","$L41","$L42","$L43","$L44","$L45"]}]}],null]}],"$L46"]}],"p":"$@47","v":null,"s":"$16"}},"u":"$@48","b":"7iLvcxyNA3VmRVUl1WHtd"}
-49:"/_next/static/chunks/2pe8r7jbf5izi.js"
-4a:I[18143,["$2","$3","$4","$5","$6","$7","$8","$9","$49"],""]
-4b:I[67933,["$2","$3","$4","$5","$6","$7","$8","$9","$49"],"default"]
-4c:I[97367,["$2","$3","$4","$5","$6","$7","$8","$9"],"OutletBoundary"]
-4e:I[27201,["$2","$3","$4","$5","$6","$7","$8","$9"],"IconMark"]
-1d:["$","$L4a",null,{"href":"/songs/","aria-label":"All songs","className":"flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-emerald-900/30 text-emerald-400 transition hover:bg-emerald-900/50","children":["$","svg",null,{"viewBox":"0 0 24 24","fill":"none","aria-hidden":true,"focusable":false,"stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","className":"h-5 w-5","children":["$","path",null,{"d":"M20 12H5M11 6l-6 6 6 6"}]}]}]
-1e:["$","h1",null,{"className":"text-3xl font-bold","children":"A Good Man Is Hard to Find"}]
-1f:["$","p",null,{"className":"text-slate-400","children":"Eddie Green"}]
-20:["$","p",null,{"className":"text-lg text-slate-200","children":["$","$L4b",null,{"k":"songPage.intro","params":{"title":"A Good Man Is Hard to Find"}}]}]
-21:["$","dl",null,{"className":"grid grid-cols-2 gap-x-6 gap-y-2 rounded-lg border border-slate-800 bg-slate-900 p-4 text-sm sm:grid-cols-4","children":[["$","div",null,{"children":[["$","dt",null,{"className":"text-xs uppercase tracking-wide text-slate-500","children":["$","$L4b",null,{"k":"songPage.key"}]}],["$","dd",null,{"className":"text-slate-100","children":"C"}]]}],["$","div",null,{"children":[["$","dt",null,{"className":"text-xs uppercase tracking-wide text-slate-500","children":["$","$L4b",null,{"k":"songPage.meter"}]}],["$","dd",null,{"className":"text-slate-100","children":"4/4"}]]}],["$","div",null,{"children":[["$","dt",null,{"className":"text-xs uppercase tracking-wide text-slate-500","children":["$","$L4b",null,{"k":"songPage.tempo"}]}],["$","dd",null,{"className":"text-slate-100","children":[132," bpm"]}]]}],["$","div",null,{"children":[["$","dt",null,{"className":"text-xs uppercase tracking-wide text-slate-500","children":["$","$L4b",null,{"k":"songPage.bars"}]}],["$","dd",null,{"className":"text-slate-100","children":45}]]}]]}]
-22:["$","$L4a",null,{"href":"/play/?id=included%3Amxcx15nq-g3ehach8s6","className":"self-start rounded-md bg-emerald-600 px-5 py-3 font-semibold text-white transition hover:bg-emerald-500","children":["$","$L4b",null,{"k":"songPage.open"}]}]
-23:["$","ul",null,{"className":"list-disc space-y-1 pl-5 text-sm text-slate-300","children":[["$","li",null,{"children":["$","$L4b",null,{"k":"songPage.anyKey"}]}],["$","li",null,{"children":["$","$L4b",null,{"k":"songPage.band"}]}],["$","li",null,{"children":["$","$L4b",null,{"k":"songPage.practice"}]}]]}]
-24:["$","p",null,{"className":"text-sm text-slate-500","children":["$","$L4a",null,{"href":"/","className":"underline hover:text-slate-300","children":["$","$L4b",null,{"k":"songPage.more"}]}]}]
-25:["$","script","script-0",{"src":"/_next/static/chunks/2pe8r7jbf5izi.js","async":true}]
-26:["$","$L4c",null,{"children":["$","$2c",null,{"name":"Next.MetadataOutlet","children":"$@4d"}]}]
-2d:["$","link","2",{"rel":"manifest","href":"/manifest.json"}]
-2e:["$","meta","3",{"name":"keywords","content":"backing tracks,jazz backing tracks,play along,play-along app,lead sheets,transpose,jazz standards,practice app,ear training,setlist app,real book,B flat,E flat,tuner"}]
-2f:["$","link","4",{"rel":"canonical","href":"https://chartjam.app/songs/a-good-man-is-hard-to-find/"}]
-30:["$","meta","5",{"name":"mobile-web-app-capable","content":"yes"}]
-31:["$","meta","6",{"name":"apple-mobile-web-app-title","content":"ChartJam"}]
-32:["$","meta","7",{"name":"apple-mobile-web-app-status-bar-style","content":"black-translucent"}]
-33:["$","meta","8",{"property":"og:title","content":"A Good Man Is Hard to Find: backing track and lead sheet in any key"}]
-34:["$","meta","9",{"property":"og:description","content":"A backing track for A Good Man Is Hard to Find by Eddie Green to play along with in your browser: the lead sheet in C or any key, for your instrument (B♭, E♭, F, bass clef), 4/4, 132 bpm. Free."}]
-35:["$","meta","10",{"property":"og:url","content":"https://chartjam.app/songs/a-good-man-is-hard-to-find/"}]
-36:["$","meta","11",{"property":"og:site_name","content":"ChartJam"}]
-37:["$","meta","12",{"property":"og:image","content":"https://chartjam.app/icons/icon-512.png"}]
-38:["$","meta","13",{"property":"og:image:width","content":"512"}]
-39:["$","meta","14",{"property":"og:image:height","content":"512"}]
-3a:["$","meta","15",{"property":"og:image:alt","content":"ChartJam"}]
-3b:["$","meta","16",{"property":"og:type","content":"website"}]
-3c:["$","meta","17",{"name":"twitter:card","content":"summary"}]
-3d:["$","meta","18",{"name":"twitter:title","content":"ChartJam: jazz backing tracks and lead sheets in any key"}]
-3e:["$","meta","19",{"name":"twitter:description","content":"Jazz backing tracks to play along with in your browser: piano, bass, guitar and drums for jazz standards and songs, lead sheets in any key and for your instrument (B♭, E♭, F, bass clef), styles from swing to bossa nova, ear training, a tuner, setlists and stage mode. Free."}]
-3f:["$","meta","20",{"name":"twitter:image","content":"https://chartjam.app/icons/icon-512.png"}]
-40:["$","link","21",{"rel":"icon","href":"/favicon.ico?favicon.1v6f1haca8v71.ico","sizes":"48x48","type":"image/x-icon"}]
-41:["$","link","22",{"rel":"icon","href":"/icons/favicon.svg","type":"image/svg+xml"}]
-42:["$","link","23",{"rel":"icon","href":"/icons/icon-192.png","sizes":"192x192","type":"image/png"}]
-43:["$","link","24",{"rel":"icon","href":"/icons/icon-512.png","sizes":"512x512","type":"image/png"}]
-44:["$","link","25",{"rel":"apple-touch-icon","href":"/icons/apple-touch-icon-180.png","sizes":"180x180","type":"image/png"}]
-45:["$","$L4e","26",{}]
-46:["$","meta",null,{"name":"next-size-adjust","content":""}]
-16:300
-4d:null
-48:true
-16:C
-1b:"$undefined"
-18:"$undefined"
-15:"$undefined"
-47:"$undefined"
-27:"$undefined"
+6:"/_next/static/chunks/1-ej5txn-wa7d.js"
+7:"/_next/static/chunks/219eis4k4iclt.js"
+8:"/_next/static/chunks/1zeg-jzmwx8v-.js"
+9:"/_next/static/chunks/03g9q0p6vog8w.js"
+a:"/_next/static/chunks/2bzlc76nnvj81.js"
+b:I[39756,["$3","$4","$5","$6","$7","$8","$9","$a"],"default"]
+c:I[37457,["$3","$4","$5","$6","$7","$8","$9","$a"],"default"]
+13:"/_next/static/chunks/2cz-ao3npg8sb.js"
+14:I[41596,["$3","$4","$5","$6","$7","$8","$9","$a","$13"],"default"]
+15:I[67933,["$3","$4","$5","$6","$7","$8","$9","$a","$13"],"default"]
+16:I[18143,["$3","$4","$5","$6","$7","$8","$9","$a","$13"],""]
+17:I[97367,["$3","$4","$5","$6","$7","$8","$9","$a"],"OutletBoundary"]
+18:"$Sreact.suspense"
+1b:"ViewportBoundary"
+1c:I[97367,["$3","$4","$5","$6","$7","$8","$9","$a"],"$1b"]
+1d:"MetadataBoundary"
+1e:I[97367,["$3","$4","$5","$6","$7","$8","$9","$a"],"$1d"]
+1f:I[27201,["$3","$4","$5","$6","$7","$8","$9","$a"],"IconMark"]
+e:X
+e:C
+f:X
+12:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","main",null,{"className":"mx-auto flex min-h-screen max-w-2xl flex-col gap-6 px-6 py-12","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"MusicComposition\",\"name\":\"A Good Man Is Hard to Find\",\"composer\":{\"@type\":\"Person\",\"name\":\"Eddie Green\"},\"musicalKey\":\"C\",\"url\":\"https://chartjam.app/songs/a-good-man-is-hard-to-find/\"}"}}],["$","div",null,{"className":"flex items-center gap-2","children":[["$","$L14",null,{"href":"/songs/","label":"about.allSongs"}],["$","h1",null,{"className":"text-3xl font-bold","children":"A Good Man Is Hard to Find"}]]}],["$","p",null,{"className":"text-slate-400","children":"Eddie Green"}],["$","p",null,{"className":"text-lg text-slate-200","children":["$","$L15",null,{"k":"songPage.intro","params":{"title":"A Good Man Is Hard to Find"}}]}],["$","dl",null,{"className":"grid grid-cols-2 gap-x-6 gap-y-2 rounded-lg border border-slate-800 bg-slate-900 p-4 text-sm sm:grid-cols-4","children":[["$","div",null,{"children":[["$","dt",null,{"className":"text-xs uppercase tracking-wide text-slate-500","children":["$","$L15",null,{"k":"songPage.key"}]}],["$","dd",null,{"className":"text-slate-100","children":"C"}]]}],["$","div",null,{"children":[["$","dt",null,{"className":"text-xs uppercase tracking-wide text-slate-500","children":["$","$L15",null,{"k":"songPage.meter"}]}],["$","dd",null,{"className":"text-slate-100","children":"4/4"}]]}],["$","div",null,{"children":[["$","dt",null,{"className":"text-xs uppercase tracking-wide text-slate-500","children":["$","$L15",null,{"k":"songPage.tempo"}]}],["$","dd",null,{"className":"text-slate-100","children":[132," bpm"]}]]}],["$","div",null,{"children":[["$","dt",null,{"className":"text-xs uppercase tracking-wide text-slate-500","children":["$","$L15",null,{"k":"songPage.bars"}]}],["$","dd",null,{"className":"text-slate-100","children":45}]]}]]}],["$","$L16",null,{"href":"/play/?id=included%3Amxcx15nq-g3ehach8s6","className":"self-start rounded-md bg-emerald-600 px-5 py-3 font-semibold text-white transition hover:bg-emerald-500","children":["$","$L15",null,{"k":"songPage.open"}]}],["$","ul",null,{"className":"list-disc space-y-1 pl-5 text-sm text-slate-300","children":[["$","li",null,{"children":["$","$L15",null,{"k":"songPage.anyKey"}]}],["$","li",null,{"children":["$","$L15",null,{"k":"songPage.band"}]}],["$","li",null,{"children":["$","$L15",null,{"k":"songPage.practice"}]}]]}],["$","p",null,{"className":"text-sm text-slate-500","children":["$","$L16",null,{"href":"/","className":"underline hover:text-slate-300","children":["$","$L15",null,{"k":"songPage.more"}]}]}]]}],[["$","script","script-0",{"src":"/_next/static/chunks/2cz-ao3npg8sb.js","async":true}]],["$","$L17",null,{"children":["$","$18",null,{"name":"Next.MetadataOutlet","children":"$@19"}]}]]}],"p":"$@1a","v":null,"s":"$f"}}]]
+10:[["children",{"s":{"n":"slug","t":"d","k":"a-good-man-is-hard-to-find","s":[]},"h":96,"d":{"r":["$","$2","c",{"children":[null,["$","$Lb",null,{"parallelRouterKey":"children","template":["$","$Lc",null,{}]}]]}],"p":"$@11","v":"$e","s":"$f"},"c":"$Q12"}]]
+1:[["children",{"s":"songs","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$Lb",null,{"parallelRouterKey":"children","template":["$","$Lc",null,{}]}]]}],"p":"$@d","v":"$e","s":"$f"},"c":"$Q10"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1c",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#f8fafc","media":"(prefers-color-scheme: light)"}],["$","meta","3",{"name":"theme-color","content":"#0f172a","media":"(prefers-color-scheme: dark)"}]]}],["$","$L1e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$18",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"A Good Man Is Hard to Find: backing track and lead sheet in any key · ChartJam"}],["$","meta","1",{"name":"description","content":"A backing track for A Good Man Is Hard to Find by Eddie Green to play along with in your browser: the lead sheet in C or any key, for your instrument (B♭, E♭, F, bass clef), 4/4, 132 bpm. Free."}],["$","link","2",{"rel":"manifest","href":"/manifest.json"}],["$","meta","3",{"name":"keywords","content":"backing tracks,jazz backing tracks,play along,play-along app,lead sheets,transpose,jazz standards,practice app,ear training,setlist app,real book,B flat,E flat,tuner"}],["$","link","4",{"rel":"canonical","href":"https://chartjam.app/songs/a-good-man-is-hard-to-find/"}],["$","meta","5",{"name":"mobile-web-app-capable","content":"yes"}],["$","meta","6",{"name":"apple-mobile-web-app-title","content":"ChartJam"}],["$","meta","7",{"name":"apple-mobile-web-app-status-bar-style","content":"black-translucent"}],["$","meta","8",{"property":"og:title","content":"A Good Man Is Hard to Find: backing track and lead sheet in any key"}],["$","meta","9",{"property":"og:description","content":"A backing track for A Good Man Is Hard to Find by Eddie Green to play along with in your browser: the lead sheet in C or any key, for your instrument (B♭, E♭, F, bass clef), 4/4, 132 bpm. Free."}],["$","meta","10",{"property":"og:url","content":"https://chartjam.app/songs/a-good-man-is-hard-to-find/"}],["$","meta","11",{"property":"og:site_name","content":"ChartJam"}],["$","meta","12",{"property":"og:image","content":"https://chartjam.app/icons/icon-512.png"}],["$","meta","13",{"property":"og:image:width","content":"512"}],["$","meta","14",{"property":"og:image:height","content":"512"}],["$","meta","15",{"property":"og:image:alt","content":"ChartJam"}],["$","meta","16",{"property":"og:type","content":"website"}],["$","meta","17",{"name":"twitter:card","content":"summary"}],["$","meta","18",{"name":"twitter:title","content":"ChartJam: jazz backing tracks and lead sheets in any key"}],["$","meta","19",{"name":"twitter:description","content":"Jazz backing tracks to play along with in your browser: piano, bass, guitar and drums for jazz standards and songs, lead sheets in any key and for your instrument (B♭, E♭, F, bass clef), styles from swing to bossa nova, ear training, a tuner, setlists and stage mode. Free."}],["$","meta","20",{"name":"twitter:image","content":"https://chartjam.app/icons/icon-512.png"}],["$","link","21",{"rel":"icon","href":"/favicon.ico?favicon.1v6f1haca8v71.ico","sizes":"48x48","type":"image/x-icon"}],["$","link","22",{"rel":"icon","href":"/icons/favicon.svg","type":"image/svg+xml"}],["$","link","23",{"rel":"icon","href":"/icons/icon-192.png","sizes":"192x192","type":"image/png"}],["$","link","24",{"rel":"icon","href":"/icons/icon-512.png","sizes":"512x512","type":"image/png"}],["$","link","25",{"rel":"apple-touch-icon","href":"/icons/apple-touch-icon-180.png","sizes":"180x180","type":"image/png"}],["$","$L1f","26",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@20","v":null,"s":"$f"}},"u":"$@21","b":"f3WicWehQPbLfMVBoX1Bk"}
+19:null
+21:true
+f:300
+f:C
+11:"$undefined"
+d:"$undefined"
+20:"$undefined"
+1a:"$undefined"
