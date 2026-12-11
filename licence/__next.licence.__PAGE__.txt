@@ -1,0 +1,73 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/3w0w62jmf3bky.js"
+3:"/_next/static/chunks/2kd-rp9u_ohyh.js"
+4:"/_next/static/chunks/1zeg-jzmwx8v-.js"
+5:"/_next/static/chunks/1asdh6za2hbz0.js"
+6:"/_next/static/chunks/219eis4k4iclt.js"
+7:"/_next/static/chunks/0h4fu17vvaimw.js"
+8:"/_next/static/chunks/1fd83oexggwm7.js"
+9:"/_next/static/chunks/175fy_skepn9b.js"
+a:I[39756,["$2","$3","$4","$5","$6","$7","$8","$9"],"default"]
+b:I[37457,["$2","$3","$4","$5","$6","$7","$8","$9"],"default"]
+c:I[27437,["$2","$3","$4","$5","$6","$7","$8","$9"],"default"]
+d:I[47178,["$2","$3","$4","$5","$6","$7","$8","$9"],"default"]
+e:I[93610,["$2","$3","$4","$5","$6","$7","$8","$9"],"default"]
+f:I[13761,["$2","$3","$4","$5","$6","$7","$8","$9"],"default"]
+10:I[40603,["$2","$3","$4","$5","$6","$7","$8","$9"],"default"]
+11:I[28977,["$2","$3","$4","$5","$6","$7","$8","$9"],"default"]
+12:I[1566,["$2","$3","$4","$5","$6","$7","$8","$9"],"default"]
+13:I[32747,["$2","$3","$4","$5","$6","$7","$8","$9"],"default"]
+14:I[33613,["$2","$3","$4","$5","$6","$7","$8","$9"],"default"]
+1b:I[47257,["$2","$3","$4","$5","$6","$7","$8","$9"],"ClientPageRoot"]
+1c:"/_next/static/chunks/27-9ew2f0ive9.js"
+1d:I[33210,["$2","$3","$4","$5","$6","$7","$8","$9","$1c"],"default"]
+20:I[97367,["$2","$3","$4","$5","$6","$7","$8","$9"],"OutletBoundary"]
+21:"$Sreact.suspense"
+24:"ViewportBoundary"
+25:I[97367,["$2","$3","$4","$5","$6","$7","$8","$9"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2","$3","$4","$5","$6","$7","$8","$9"],"$26"]
+:HL["/_next/static/chunks/2cy3s7viz5fqh.css","style"]
+16:X
+19:X
+19:C
+1a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1b",null,{"Component":"$1d","serverProvidedParams":{"searchParams":{},"params":{},"promises":["$@1e","$@1f"]}}],[["$","script","script-0",{"src":"/_next/static/chunks/27-9ew2f0ive9.js","async":true}]],["$","$L20",null,{"children":["$","$21",null,{"name":"Next.MetadataOutlet","children":"$@22"}]}]]}],"p":"$@23","v":null,"s":"$16"}}]]
+17:[["children",{"s":"licence","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@18","v":"$19","s":"$16"},"c":"$Q1a"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2cy3s7viz5fqh.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/3w0w62jmf3bky.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/2kd-rp9u_ohyh.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/1zeg-jzmwx8v-.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/1asdh6za2hbz0.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/219eis4k4iclt.js","async":true}],["$","script","script-5",{"src":"/_next/static/chunks/0h4fu17vvaimw.js","async":true}],["$","script","script-6",{"src":"/_next/static/chunks/1fd83oexggwm7.js","async":true}],["$","script","script-7",{"src":"/_next/static/chunks/175fy_skepn9b.js","async":true}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","script",null,{"dangerouslySetInnerHTML":{"__html":"try{var t=localStorage.getItem(\"irealsheet.theme\");if(t===\"light\"||t===\"dark\")document.documentElement.dataset.theme=t}catch(e){}"}}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"try{var c=localStorage.getItem(\"chartjam.locale\"),L=[\"en\",\"nl\",\"fr\",\"de\",\"es\",\"pt-BR\",\"it\"],l=\"en\";if(L.indexOf(c)>=0)l=c;else{var p=navigator.languages||[navigator.language],f=0;for(var i=0;i<p.length&&!f;i++){var t=(p[i]||\"\").toLowerCase(),b=t.split(\"-\")[0];for(var j=0;j<L.length;j++){var m=L[j].toLowerCase();if(m===t||m.split(\"-\")[0]===b){l=L[j];f=1;break}}}}var d=document.documentElement;d.lang=l;if(l!==\"en\"){d.setAttribute(\"data-i18n-pending\",\"\");setTimeout(function(){d.removeAttribute(\"data-i18n-pending\")},1500)}}catch(e){}"}}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"try{if(localStorage.getItem(\"chartjam.aboutHidden\")===\"1\")document.documentElement.setAttribute(\"data-about-hidden\",\"\")}catch(e){}"}}]]}],["$","body",null,{"className":"_2HyNMa_variable antialiased bg-slate-950 text-slate-100","children":[["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}],["$","$Lc",null,{}],["$","$Ld",null,{}],["$","$Le",null,{}],["$","$Lf",null,{}],["$","$L10",null,{}],["$","$L11",null,{}],["$","$L12",null,{}],["$","$L13",null,{}],["$","$L14",null,{"basePath":""}]]}]]}]]}],"p":"$@15","v":null,"s":"$16"},"c":"$Q17"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#f8fafc","media":"(prefers-color-scheme: light)"}],["$","meta","3",{"name":"theme-color","content":"#0f172a","media":"(prefers-color-scheme: dark)"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$21",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"ChartJam: jazz backing tracks and lead sheets in any key"}],["$","meta","1",{"name":"description","content":"Jazz backing tracks to play along with in your browser: piano, bass, guitar and drums for jazz standards and songs, lead sheets in any key and for your instrument (B♭, E♭, F, bass clef), styles from swing to bossa nova, ear training, a tuner, setlists and stage mode. Free."}],"$L28","$L29","$L2a","$L2b","$L2c","$L2d","$L2e","$L2f","$L30","$L31","$L32","$L33","$L34","$L35","$L36","$L37","$L38","$L39","$L3a","$L3b","$L3c","$L3d","$L3e","$L3f","$L40"]}]}],null]}],"$L41"]}],"p":"$@42","v":null,"s":"$16"}},"u":"$@43","b":"7iLvcxyNA3VmRVUl1WHtd"}
+44:I[27201,["$2","$3","$4","$5","$6","$7","$8","$9"],"IconMark"]
+1e:{}
+1f:"$1a:0:1:d:r:props:children:0:props:serverProvidedParams:params"
+22:null
+28:["$","link","2",{"rel":"manifest","href":"/manifest.json"}]
+29:["$","meta","3",{"name":"keywords","content":"backing tracks,jazz backing tracks,play along,play-along app,lead sheets,transpose,jazz standards,practice app,ear training,setlist app,real book,B flat,E flat,tuner"}]
+2a:["$","link","4",{"rel":"canonical","href":"https://chartjam.app/"}]
+2b:["$","meta","5",{"name":"mobile-web-app-capable","content":"yes"}]
+2c:["$","meta","6",{"name":"apple-mobile-web-app-title","content":"ChartJam"}]
+2d:["$","meta","7",{"name":"apple-mobile-web-app-status-bar-style","content":"black-translucent"}]
+2e:["$","meta","8",{"property":"og:title","content":"ChartJam: jazz backing tracks and lead sheets in any key"}]
+2f:["$","meta","9",{"property":"og:description","content":"Jazz backing tracks to play along with in your browser: piano, bass, guitar and drums for jazz standards and songs, lead sheets in any key and for your instrument (B♭, E♭, F, bass clef), styles from swing to bossa nova, ear training, a tuner, setlists and stage mode. Free."}]
+30:["$","meta","10",{"property":"og:url","content":"https://chartjam.app/"}]
+31:["$","meta","11",{"property":"og:site_name","content":"ChartJam"}]
+32:["$","meta","12",{"property":"og:image","content":"https://chartjam.app/icons/icon-512.png"}]
+33:["$","meta","13",{"property":"og:image:width","content":"512"}]
+34:["$","meta","14",{"property":"og:image:height","content":"512"}]
+35:["$","meta","15",{"property":"og:image:alt","content":"ChartJam"}]
+36:["$","meta","16",{"property":"og:type","content":"website"}]
+37:["$","meta","17",{"name":"twitter:card","content":"summary"}]
+38:["$","meta","18",{"name":"twitter:title","content":"ChartJam: jazz backing tracks and lead sheets in any key"}]
+39:["$","meta","19",{"name":"twitter:description","content":"Jazz backing tracks to play along with in your browser: piano, bass, guitar and drums for jazz standards and songs, lead sheets in any key and for your instrument (B♭, E♭, F, bass clef), styles from swing to bossa nova, ear training, a tuner, setlists and stage mode. Free."}]
+3a:["$","meta","20",{"name":"twitter:image","content":"https://chartjam.app/icons/icon-512.png"}]
+3b:["$","link","21",{"rel":"icon","href":"/favicon.ico?favicon.1v6f1haca8v71.ico","sizes":"48x48","type":"image/x-icon"}]
+3c:["$","link","22",{"rel":"icon","href":"/icons/favicon.svg","type":"image/svg+xml"}]
+3d:["$","link","23",{"rel":"icon","href":"/icons/icon-192.png","sizes":"192x192","type":"image/png"}]
+3e:["$","link","24",{"rel":"icon","href":"/icons/icon-512.png","sizes":"512x512","type":"image/png"}]
+3f:["$","link","25",{"rel":"apple-touch-icon","href":"/icons/apple-touch-icon-180.png","sizes":"180x180","type":"image/png"}]
+40:["$","$L44","26",{}]
+41:["$","meta",null,{"name":"next-size-adjust","content":""}]
+16:300
+43:true
+16:C
+18:"$undefined"
+15:"$undefined"
+42:"$undefined"
+23:"$undefined"
