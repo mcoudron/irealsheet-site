@@ -2,4 +2,4 @@
 :HL["/_next/static/media/GeistVF-s.p.0e569l9b0bre8.woff","font",{"crossOrigin":"","type":"font/woff"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"terms","h":96,"c":"$Q2"}]]
-0:{"b":"b6BLcQnBSO62EJsBgqQkx","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"qa4xjfDG9lzdyxeVvkXQi","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
