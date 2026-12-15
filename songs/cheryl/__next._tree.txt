@@ -1,6 +1,6 @@
-:HL["/_next/static/chunks/36nml2v245xg8.css","style"]
+:HL["/_next/static/chunks/44xfelri7ia_4.css","style"]
 :HL["/_next/static/media/GeistVF-s.p.0e569l9b0bre8.woff","font",{"crossOrigin":"","type":"font/woff"}]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"cheryl","s":[]},"h":96,"c":"$Q3"}]]
 1:[["children",{"s":"songs","h":96,"c":"$Q2"}]]
-0:{"b":"A574uULdBlUyCuNSWTfhG","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"y7FKz88T5iUhDBGBLR8I0","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
