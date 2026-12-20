@@ -1,6 +1,6 @@
-:HL["/_next/static/chunks/0sn0hzf68hh-2.css","style"]
+:HL["/_next/static/chunks/3nnp13_fc5scg.css","style"]
 :HL["/_next/static/media/GeistVF-s.p.0e569l9b0bre8.woff","font",{"crossOrigin":"","type":"font/woff"}]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"see-see-rider","s":[]},"h":96,"c":"$Q3"}]]
 1:[["children",{"s":"songs","h":64,"c":"$Q2"}]]
-0:{"b":"WpNjR6HxuVEj5WO_JSgVE","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"UBUBIKR7lUSG-hvT4ox4f","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
