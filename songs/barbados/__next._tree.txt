@@ -1,6 +1,6 @@
-:HL["/_next/static/chunks/2uc_0qkdddn-7.css","style"]
+:HL["/_next/static/chunks/2c87xsz-nux7k.css","style"]
 :HL["/_next/static/media/GeistVF-s.p.0e569l9b0bre8.woff","font",{"crossOrigin":"","type":"font/woff"}]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"barbados","s":[]},"h":96,"c":"$Q3"}]]
 1:[["children",{"s":"songs","h":64,"c":"$Q2"}]]
-0:{"b":"Sy8OOQegXJJrkqPZkmCZn","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"wD3fIrIfUmabY5y98bInl","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
