@@ -1,6 +1,6 @@
-:HL["/_next/static/chunks/0tpgef0s504-e.css","style"]
+:HL["/_next/static/chunks/26v-hu897xyvd.css","style"]
 :HL["/_next/static/media/GeistVF-s.p.0e569l9b0bre8.woff","font",{"crossOrigin":"","type":"font/woff"}]
 :HL["/press/chartjam-logo.svg","image"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"press","h":64,"c":"$Q2"}]]
-0:{"b":"t_1nqaHTLF-MEFb6F35iT","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"_EXWXNP_Se037QoMm4pp2","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
